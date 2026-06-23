@@ -2,6 +2,8 @@
 
 REST API Laravel untuk CRUD Customer dengan dokumentasi Swagger.
 
+![alt text](image.png)
+
 ## Persyaratan
 
 - PHP ^8.2
